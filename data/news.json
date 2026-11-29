@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-29T05:25:45Z"
+    "publishedAt": "2026-11-29T14:58:40Z"
   },
   {
     "id": "news-ae36ed88a90c",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-29T05:25:45Z"
+    "publishedAt": "2026-11-29T14:58:40Z"
   },
   {
     "id": "news-de8fdba8f0dd",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-29T05:25:45Z"
+    "publishedAt": "2026-11-29T14:58:40Z"
   },
   {
     "id": "news-c38bd14b3269",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-29T05:25:45Z"
+    "publishedAt": "2026-11-29T14:58:40Z"
   },
   {
     "id": "news-d7d6c469d7f8",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-29T05:25:45Z"
+    "publishedAt": "2026-11-29T14:58:40Z"
   },
   {
     "id": "news-dbc9490c38a0",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-29T05:25:45Z"
+    "publishedAt": "2026-11-29T14:58:40Z"
+  },
+  {
+    "id": "news-7c0a91ae8467",
+    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+    "summary": "I. Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three seconds:Recalculating...Thinking...Would you like a more scenic route?II. Odysseus…",
+    "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-11-28T14:00:01Z"
   },
   {
     "id": "news-0f9957586415",
@@ -464,16 +474,6 @@
     "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
     "summary": "Google's Gemini 4 Hydrogen brings strong spatial and embodied reasoning capabilities to a fast, efficient model built specifically for robotics. To help developers put these capabilities to work, the new Robotics plugin…",
     "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-11-20T17:30:12Z"
-  },
-  {
-    "id": "news-2c5e4844c010",
-    "title": "Build full-stack Android apps with Gemini in Google AI Studio",
-    "summary": "Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI Logic, a faster HD emulator with audio,…",
-    "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
