@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T03:55:31Z"
+    "publishedAt": "2026-11-30T14:52:53Z"
   },
   {
     "id": "news-ae36ed88a90c",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T03:55:31Z"
+    "publishedAt": "2026-11-30T14:52:53Z"
   },
   {
     "id": "news-de8fdba8f0dd",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T03:55:31Z"
+    "publishedAt": "2026-11-30T14:52:53Z"
   },
   {
     "id": "news-c38bd14b3269",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T03:55:31Z"
+    "publishedAt": "2026-11-30T14:52:53Z"
   },
   {
     "id": "news-d7d6c469d7f8",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T03:55:31Z"
+    "publishedAt": "2026-11-30T14:52:53Z"
   },
   {
     "id": "news-dbc9490c38a0",
@@ -57,7 +57,47 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T03:55:31Z"
+    "publishedAt": "2026-11-30T14:52:53Z"
+  },
+  {
+    "id": "news-39c5aa0c0843",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-11-30T13:56:10Z"
+  },
+  {
+    "id": "news-3032eb2f1af8",
+    "title": "Edge AI in wonderland",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-11-30T11:16:32Z"
+  },
+  {
+    "id": "news-02182dc8d46c",
+    "title": "A new model helps AI and humans team up effectively",
+    "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+    "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-11-30T05:00:00Z"
+  },
+  {
+    "id": "news-aa8069dc547f",
+    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+    "summary": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I…",
+    "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-11-29T14:00:01Z"
   },
   {
     "id": "news-7c0a91ae8467",
@@ -438,45 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-11-22T00:00:00Z"
-  },
-  {
-    "id": "news-33a61caea8aa",
-    "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-    "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
-    "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-11-20T21:00:00Z"
-  },
-  {
-    "id": "news-480a8b723958",
-    "title": "New approach enables physically consistent AI models of chaotic systems",
-    "summary": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
-    "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-11-20T20:00:00Z"
-  },
-  {
-    "id": "news-e3f1cd914aee",
-    "title": "Accelerating development for massive Git repositories",
-    "summary": "Meet Another Build File Service (ABFS), Google's open-source content-addressable filesystem and build cache that cuts Android checkouts to",
-    "url": "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-11-20T17:30:12Z"
-  },
-  {
-    "id": "news-9702532486ea",
-    "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-    "summary": "Google's Gemini 4 Hydrogen brings strong spatial and embodied reasoning capabilities to a fast, efficient model built specifically for robotics. To help developers put these capabilities to work, the new Robotics plugin…",
-    "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-11-20T17:30:12Z"
   }
 ]
