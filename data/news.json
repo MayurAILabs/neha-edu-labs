@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T14:52:53Z"
+    "publishedAt": "2026-12-01T05:28:30Z"
   },
   {
     "id": "news-ae36ed88a90c",
@@ -17,17 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T14:52:53Z"
-  },
-  {
-    "id": "news-de8fdba8f0dd",
-    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-    "summary": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent…",
-    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-11-30T14:52:53Z"
+    "publishedAt": "2026-12-01T05:28:30Z"
   },
   {
     "id": "news-c38bd14b3269",
@@ -37,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T14:52:53Z"
+    "publishedAt": "2026-12-01T05:28:30Z"
   },
   {
     "id": "news-d7d6c469d7f8",
@@ -47,13 +37,113 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-11-30T14:52:53Z"
+    "publishedAt": "2026-12-01T05:28:30Z"
   },
   {
     "id": "news-dbc9490c38a0",
     "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
     "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
     "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-01T05:28:30Z"
+  },
+  {
+    "id": "news-9ae1b1955369",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-01T05:28:30Z"
+  },
+  {
+    "id": "news-e093bb0035b6",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-11-30T22:15:02Z"
+  },
+  {
+    "id": "news-2c22c277e804",
+    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+    "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+    "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-11-30T21:00:00Z"
+  },
+  {
+    "id": "news-83b28f1b45d4",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-11-30T17:30:00Z"
+  },
+  {
+    "id": "news-8aca65860ea3",
+    "title": "How agents are reshaping software engineering",
+    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-11-30T17:00:00Z"
+  },
+  {
+    "id": "news-4dbb5820bd85",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-11-30T16:17:39Z"
+  },
+  {
+    "id": "news-bb60ecb806f6",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work…",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-11-30T16:00:00Z"
+  },
+  {
+    "id": "news-7d9b2122caf5",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-11-30T15:10:01Z"
+  },
+  {
+    "id": "news-35b69391322d",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-11-30T15:00:00Z"
+  },
+  {
+    "id": "news-de8fdba8f0dd",
+    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+    "summary": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent…",
+    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -80,6 +170,16 @@
     "publishedAt": "2026-11-30T11:16:32Z"
   },
   {
+    "id": "news-56ed04547c65",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-11-30T08:00:00Z"
+  },
+  {
     "id": "news-02182dc8d46c",
     "title": "A new model helps AI and humans team up effectively",
     "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
@@ -88,6 +188,26 @@
     "source": "MIT News — AI",
     "category": "AI",
     "publishedAt": "2026-11-30T05:00:00Z"
+  },
+  {
+    "id": "news-42e75c4eeacc",
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "news-e1c113cf7eac",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-11-30T00:00:00Z"
   },
   {
     "id": "news-aa8069dc547f",
@@ -358,125 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-11-23T21:20:00Z"
-  },
-  {
-    "id": "news-f82e2058d3bb",
-    "title": "Many languages, one common neural code",
-    "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-    "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-11-23T21:15:00Z"
-  },
-  {
-    "id": "news-ca38829e7312",
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/robotrack",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-23T17:20:37Z"
-  },
-  {
-    "id": "news-5080a13c0be9",
-    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the…",
-    "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-11-23T17:00:08Z"
-  },
-  {
-    "id": "news-c5903c8754bb",
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-11-23T17:00:00Z"
-  },
-  {
-    "id": "news-9dddeb89e408",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-11-23T16:59:40Z"
-  },
-  {
-    "id": "news-99ce44242649",
-    "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
-    "summary": "What you will learn about: How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones.How transparent and regenerative…",
-    "url": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-11-23T14:08:53Z"
-  },
-  {
-    "id": "news-f8d8466e185e",
-    "title": "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
-    "summary": "Streaming DiLoCo in MaxText enables developers to efficiently train large language models across geographically distributed TPU slices by streaming parameter fragments instead of synchronizing full models at every step.…",
-    "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-11-23T11:43:55Z"
-  },
-  {
-    "id": "news-f8a4e02f4212",
-    "title": "Connected intelligence for in-house legal",
-    "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside…",
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-11-23T08:00:00Z"
-  },
-  {
-    "id": "news-680b35173b97",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-11-23T08:00:00Z"
-  },
-  {
-    "id": "news-315fb775dc30",
-    "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-    "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-    "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-11-23T05:00:00Z"
-  },
-  {
-    "id": "news-6fd4c32fe34a",
-    "title": "How to build and maintain an agentic evaluation",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/agentic-evals",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-23T00:00:00Z"
-  },
-  {
-    "id": "news-de5cd1a6d51d",
-    "title": "Perplexity and Intelligence",
-    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "url": "https://openai.com/index/perplexity-and-intelligence",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-11-22T00:00:00Z"
   }
 ]
