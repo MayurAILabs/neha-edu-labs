@@ -1,5 +1,135 @@
 [
   {
+    "id": "news-d7d6c469d7f8",
+    "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
+    "summary": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As…",
+    "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T23:48:18Z"
+  },
+  {
+    "id": "news-dbc9490c38a0",
+    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+    "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
+    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T23:48:18Z"
+  },
+  {
+    "id": "news-9ae1b1955369",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T23:48:18Z"
+  },
+  {
+    "id": "news-de8fdba8f0dd",
+    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+    "summary": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent…",
+    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T23:48:18Z"
+  },
+  {
+    "id": "news-df307ca0c877",
+    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+    "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T23:48:18Z"
+  },
+  {
+    "id": "news-b77c89193639",
+    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+    "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and…",
+    "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T23:48:18Z"
+  },
+  {
+    "id": "news-4f4cd8230eaa",
+    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at…",
+    "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-02T21:58:18Z"
+  },
+  {
+    "id": "news-f2921a416040",
+    "title": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-02T20:00:00Z"
+  },
+  {
+    "id": "news-ed47d5ee052b",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of…",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-02T18:30:34Z"
+  },
+  {
+    "id": "news-622a06fa28d8",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-02T15:59:23Z"
+  },
+  {
+    "id": "news-1892b127ca8e",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-02T15:06:47Z"
+  },
+  {
+    "id": "news-bf6d309d265a",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for…",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-02T01:19:00Z"
+  },
+  {
+    "id": "news-a7ba952ed867",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-02T01:05:00Z"
+  },
+  {
     "id": "news-ce0a30f76c3f",
     "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
     "summary": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry…",
@@ -30,34 +160,24 @@
     "publishedAt": "2026-12-02T01:04:37Z"
   },
   {
-    "id": "news-d7d6c469d7f8",
-    "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
-    "summary": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As…",
-    "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T01:04:37Z"
+    "id": "news-472e764eb88a",
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-02T00:00:00Z"
   },
   {
-    "id": "news-dbc9490c38a0",
-    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
-    "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
-    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T01:04:37Z"
-  },
-  {
-    "id": "news-9ae1b1955369",
-    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T01:04:37Z"
+    "id": "news-d477ee79a8a9",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-02T00:00:00Z"
   },
   {
     "id": "news-5633b5e86b83",
@@ -108,6 +228,16 @@
     "source": "MIT News — AI",
     "category": "AI",
     "publishedAt": "2026-12-01T21:35:00Z"
+  },
+  {
+    "id": "news-f5a5be7787a2",
+    "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+    "summary": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes.Serving as your 2026 president has been one of the greatest honors of my…",
+    "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-01T19:00:01Z"
   },
   {
     "id": "news-2e82fccf90ea",
@@ -290,16 +420,6 @@
     "publishedAt": "2026-11-30T15:00:00Z"
   },
   {
-    "id": "news-de8fdba8f0dd",
-    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-    "summary": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent…",
-    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-11-30T14:52:53Z"
-  },
-  {
     "id": "news-39c5aa0c0843",
     "title": "AutoFA: Towards Targeted AI Improvement",
     "summary": "Latest update from Hugging Face.",
@@ -358,125 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-11-30T00:00:00Z"
-  },
-  {
-    "id": "news-aa8069dc547f",
-    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
-    "summary": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I…",
-    "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-11-29T14:00:01Z"
-  },
-  {
-    "id": "news-7c0a91ae8467",
-    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-    "summary": "I. Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three seconds:Recalculating...Thinking...Would you like a more scenic route?II. Odysseus…",
-    "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-11-28T14:00:01Z"
-  },
-  {
-    "id": "news-0f9957586415",
-    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.At the time, prompt engineering was being touted as one of the hot new…",
-    "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-11-27T14:00:01Z"
-  },
-  {
-    "id": "news-2d7f8b4f8454",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-27T00:00:00Z"
-  },
-  {
-    "id": "news-99043acd3b6a",
-    "title": "Come for the Games, Stay for the Community With GeForce NOW",
-    "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online…",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-11-26T14:00:22Z"
-  },
-  {
-    "id": "news-1beb336d7314",
-    "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-    "summary": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look…",
-    "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-11-26T14:00:02Z"
-  },
-  {
-    "id": "news-02a088434703",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-26T11:37:17Z"
-  },
-  {
-    "id": "news-d3aa48daa62d",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-26T05:05:36Z"
-  },
-  {
-    "id": "news-c01600d41603",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/training-swarms",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-26T00:00:00Z"
-  },
-  {
-    "id": "news-37b5c9ba9326",
-    "title": "Where scientists draw the line on AI agents",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-25T18:52:55Z"
-  },
-  {
-    "id": "news-c510c0910746",
-    "title": "Art of play in the age of AI",
-    "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on…",
-    "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-11-25T16:00:00Z"
-  },
-  {
-    "id": "news-aebda1f4858d",
-    "title": "Art of play in the age of AI",
-    "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on…",
-    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-11-25T16:00:00Z"
   }
 ]
