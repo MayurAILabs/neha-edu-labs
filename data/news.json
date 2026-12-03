@@ -1,5 +1,195 @@
 [
   {
+    "id": "news-dbc9490c38a0",
+    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+    "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
+    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-03T23:33:01Z"
+  },
+  {
+    "id": "news-9ae1b1955369",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-03T23:33:01Z"
+  },
+  {
+    "id": "news-df307ca0c877",
+    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+    "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-03T23:33:01Z"
+  },
+  {
+    "id": "news-b77c89193639",
+    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+    "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and…",
+    "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-03T23:33:01Z"
+  },
+  {
+    "id": "news-6ca0717fa190",
+    "title": "Catch token misuse with Agent Anomaly Detection",
+    "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes,…",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-03T23:33:01Z"
+  },
+  {
+    "id": "news-e241a3925d2b",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like…",
+    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-03T23:33:01Z"
+  },
+  {
+    "id": "news-16b402df928c",
+    "title": "Could AI be used to predict pregnancy complications?",
+    "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+    "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-03T22:00:00Z"
+  },
+  {
+    "id": "news-cf55e81e5da8",
+    "title": "Seeing the future with enterprise AI",
+    "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+    "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-03T21:35:00Z"
+  },
+  {
+    "id": "news-e6baf3b50899",
+    "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+    "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.Designed for high school students ages 14 to 17, the nine-day residential…",
+    "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-03T19:00:01Z"
+  },
+  {
+    "id": "news-cc1f9018dde7",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-03T18:00:00Z"
+  },
+  {
+    "id": "news-965a332eb5ef",
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of…",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-03T17:43:50Z"
+  },
+  {
+    "id": "news-37e2b0d2c2bf",
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "Here are Google’s latest AI updates from November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-03T17:00:00Z"
+  },
+  {
+    "id": "news-2823d63cdd31",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a…",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-03T16:00:33Z"
+  },
+  {
+    "id": "news-c794660dc50f",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-03T15:55:32Z"
+  },
+  {
+    "id": "news-cf4c73d79350",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-03T14:00:00Z"
+  },
+  {
+    "id": "news-7269235ed2cd",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-03T14:00:00Z"
+  },
+  {
+    "id": "news-ec02305e0a9f",
+    "title": "How we measure alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-03T12:00:00Z"
+  },
+  {
+    "id": "news-66a22631f353",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-03T08:00:00Z"
+  },
+  {
+    "id": "news-89c5d2b005a4",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-03T05:01:31Z"
+  },
+  {
     "id": "news-d7d6c469d7f8",
     "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
     "summary": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As…",
@@ -10,50 +200,10 @@
     "publishedAt": "2026-12-02T23:48:18Z"
   },
   {
-    "id": "news-dbc9490c38a0",
-    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
-    "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
-    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T23:48:18Z"
-  },
-  {
-    "id": "news-9ae1b1955369",
-    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T23:48:18Z"
-  },
-  {
     "id": "news-de8fdba8f0dd",
     "title": "Check what your AI agents do before they do it, with Semantic governance policies",
     "summary": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent…",
     "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T23:48:18Z"
-  },
-  {
-    "id": "news-df307ca0c877",
-    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-    "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T23:48:18Z"
-  },
-  {
-    "id": "news-b77c89193639",
-    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
-    "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and…",
-    "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -74,6 +224,16 @@
     "title": "The demand for frontier intelligence",
     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-02T20:00:00Z"
+  },
+  {
+    "id": "news-94e1925493f4",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
     "category": "AI",
@@ -250,6 +410,26 @@
     "publishedAt": "2026-12-01T18:00:22Z"
   },
   {
+    "id": "news-5568840391b0",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-01T17:01:46Z"
+  },
+  {
+    "id": "news-64c64f6e043c",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-01T16:58:29Z"
+  },
+  {
     "id": "news-574d73863e27",
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -298,185 +478,5 @@
     "source": "IEEE Spectrum",
     "category": "Engineering",
     "publishedAt": "2026-12-01T14:00:01Z"
-  },
-  {
-    "id": "news-0c87a819f543",
-    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-    "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and…",
-    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-01T10:00:52Z"
-  },
-  {
-    "id": "news-b2d05ee9dd69",
-    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-    "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at…",
-    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-01T10:00:47Z"
-  },
-  {
-    "id": "news-e093bb0035b6",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-30T22:15:02Z"
-  },
-  {
-    "id": "news-2c22c277e804",
-    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-    "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-    "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-11-30T21:00:00Z"
-  },
-  {
-    "id": "news-83b28f1b45d4",
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-11-30T17:30:00Z"
-  },
-  {
-    "id": "news-626298eceea6",
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-11-30T17:30:00Z"
-  },
-  {
-    "id": "news-8aca65860ea3",
-    "title": "How agents are reshaping software engineering",
-    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-11-30T17:00:00Z"
-  },
-  {
-    "id": "news-4dbb5820bd85",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-30T16:17:39Z"
-  },
-  {
-    "id": "news-bb60ecb806f6",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work…",
-    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-11-30T16:00:00Z"
-  },
-  {
-    "id": "news-93cf93685318",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work…",
-    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-11-30T16:00:00Z"
-  },
-  {
-    "id": "news-7d9b2122caf5",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-30T15:10:01Z"
-  },
-  {
-    "id": "news-35b69391322d",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-11-30T15:00:00Z"
-  },
-  {
-    "id": "news-39c5aa0c0843",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/nvidia/autofa",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-30T13:56:10Z"
-  },
-  {
-    "id": "news-3032eb2f1af8",
-    "title": "Edge AI in wonderland",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-11-30T11:16:32Z"
-  },
-  {
-    "id": "news-56ed04547c65",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-11-30T08:00:00Z"
-  },
-  {
-    "id": "news-02182dc8d46c",
-    "title": "A new model helps AI and humans team up effectively",
-    "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-    "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-11-30T05:00:00Z"
-  },
-  {
-    "id": "news-42e75c4eeacc",
-    "title": "People must remain in control of the future",
-    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-11-30T00:00:00Z"
-  },
-  {
-    "id": "news-e1c113cf7eac",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-11-30T00:00:00Z"
   }
 ]
