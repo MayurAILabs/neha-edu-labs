@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-03T23:33:01Z"
+    "publishedAt": "2026-12-04T12:48:29Z"
   },
   {
     "id": "news-9ae1b1955369",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-03T23:33:01Z"
+    "publishedAt": "2026-12-04T12:48:29Z"
   },
   {
     "id": "news-df307ca0c877",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-03T23:33:01Z"
+    "publishedAt": "2026-12-04T12:48:29Z"
   },
   {
     "id": "news-b77c89193639",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-03T23:33:01Z"
+    "publishedAt": "2026-12-04T12:48:29Z"
   },
   {
     "id": "news-6ca0717fa190",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-03T23:33:01Z"
+    "publishedAt": "2026-12-04T12:48:29Z"
   },
   {
     "id": "news-e241a3925d2b",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-03T23:33:01Z"
+    "publishedAt": "2026-12-04T12:48:29Z"
+  },
+  {
+    "id": "news-dbb2285f26a4",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/qwen4",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "news-c42ad53669c7",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I…",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-03T23:53:06Z"
+  },
+  {
+    "id": "news-28e8020381b2",
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a…",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-03T23:41:53Z"
   },
   {
     "id": "news-16b402df928c",
@@ -448,35 +478,5 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-01T15:56:55Z"
-  },
-  {
-    "id": "news-9481c9bad7bc",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-01T15:50:26Z"
-  },
-  {
-    "id": "news-4593d3438e29",
-    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-    "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set.…",
-    "url": "https://spectrum.ieee.org/erector-set-inventor",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-01T15:00:01Z"
-  },
-  {
-    "id": "news-5782c1f21386",
-    "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-    "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as…",
-    "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-01T14:00:01Z"
   }
 ]
