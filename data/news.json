@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T00:19:18Z"
+    "publishedAt": "2026-12-08T11:36:31Z"
   },
   {
     "id": "news-df307ca0c877",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T00:19:18Z"
+    "publishedAt": "2026-12-08T11:36:31Z"
   },
   {
     "id": "news-b77c89193639",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T00:19:18Z"
+    "publishedAt": "2026-12-08T11:36:31Z"
   },
   {
     "id": "news-6ca0717fa190",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T00:19:18Z"
+    "publishedAt": "2026-12-08T11:36:31Z"
   },
   {
     "id": "news-e241a3925d2b",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T00:19:18Z"
+    "publishedAt": "2026-12-08T11:36:31Z"
   },
   {
     "id": "news-73c21b76975d",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T00:19:18Z"
+    "publishedAt": "2026-12-08T11:36:31Z"
+  },
+  {
+    "id": "news-58b934a41ffd",
+    "title": "Post-quantum SSH on the Hub",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-08T00:00:00Z"
   },
   {
     "id": "news-9dc88386aad0",
@@ -464,16 +474,6 @@
     "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
     "summary": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry…",
     "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T01:04:37Z"
-  },
-  {
-    "id": "news-ae36ed88a90c",
-    "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
-    "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
-    "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
