@@ -1,5 +1,125 @@
 [
   {
+    "id": "news-9ae1b1955369",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-08T00:19:18Z"
+  },
+  {
+    "id": "news-df307ca0c877",
+    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+    "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-08T00:19:18Z"
+  },
+  {
+    "id": "news-b77c89193639",
+    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+    "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and…",
+    "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-08T00:19:18Z"
+  },
+  {
+    "id": "news-6ca0717fa190",
+    "title": "Catch token misuse with Agent Anomaly Detection",
+    "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes,…",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-08T00:19:18Z"
+  },
+  {
+    "id": "news-e241a3925d2b",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like…",
+    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-08T00:19:18Z"
+  },
+  {
+    "id": "news-73c21b76975d",
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage…",
+    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-08T00:19:18Z"
+  },
+  {
+    "id": "news-9dc88386aad0",
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.…",
+    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-07T23:05:46Z"
+  },
+  {
+    "id": "news-f54128ca3bfc",
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and…",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-07T22:09:17Z"
+  },
+  {
+    "id": "news-7bee32cfa5b2",
+    "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+    "summary": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems?That’s a question the 2026 GenAI for Good Challenge seeks…",
+    "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-07T19:00:01Z"
+  },
+  {
+    "id": "news-be4a6b22ba43",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-07T18:00:00Z"
+  },
+  {
+    "id": "news-0d5f0719e6b2",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot…",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-07T16:54:29Z"
+  },
+  {
+    "id": "news-e5c74e5545c1",
+    "title": "What does it mean to be a scientist in a world with AI?",
+    "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+    "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-07T14:00:00Z"
+  },
+  {
     "id": "news-dbc9490c38a0",
     "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
     "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
@@ -10,54 +130,14 @@
     "publishedAt": "2026-12-07T10:56:09Z"
   },
   {
-    "id": "news-9ae1b1955369",
-    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-07T10:56:09Z"
-  },
-  {
-    "id": "news-df307ca0c877",
-    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-    "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-07T10:56:09Z"
-  },
-  {
-    "id": "news-b77c89193639",
-    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
-    "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and…",
-    "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-07T10:56:09Z"
-  },
-  {
-    "id": "news-6ca0717fa190",
-    "title": "Catch token misuse with Agent Anomaly Detection",
-    "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes,…",
-    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-07T10:56:09Z"
-  },
-  {
-    "id": "news-e241a3925d2b",
-    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-    "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like…",
-    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-07T10:56:09Z"
+    "id": "news-40bcf391c440",
+    "title": "Harness Adapters for All, Now!",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-07T00:00:00Z"
   },
   {
     "id": "news-ad8ab30bcfe6",
@@ -398,85 +478,5 @@
     "source": "Google Developers",
     "category": "Programming",
     "publishedAt": "2026-12-02T01:04:37Z"
-  },
-  {
-    "id": "news-c38bd14b3269",
-    "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
-    "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google…",
-    "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-02T01:04:37Z"
-  },
-  {
-    "id": "news-472e764eb88a",
-    "title": "Bringing dots to more people in ChatGPT",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-02T00:00:00Z"
-  },
-  {
-    "id": "news-d477ee79a8a9",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/voice-code-bench",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-02T00:00:00Z"
-  },
-  {
-    "id": "news-5633b5e86b83",
-    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-    "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For…",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-01T23:13:57Z"
-  },
-  {
-    "id": "news-a61e7c3cf3ea",
-    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-    "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of…",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-01T22:23:50Z"
-  },
-  {
-    "id": "news-911b0a352e69",
-    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-    "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for…",
-    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-01T22:12:59Z"
-  },
-  {
-    "id": "news-78add1e324d4",
-    "title": "Children, AI, and chatbots",
-    "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-    "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-01T22:00:00Z"
-  },
-  {
-    "id": "news-6c68edb83f2a",
-    "title": "A new form of memory helps robots learn complex skills",
-    "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-01T21:35:00Z"
   }
 ]
