@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T23:01:26Z"
+    "publishedAt": "2026-12-09T09:24:40Z"
   },
   {
     "id": "news-73c21b76975d",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T23:01:26Z"
+    "publishedAt": "2026-12-09T09:24:40Z"
   },
   {
     "id": "news-e9a9b74b8077",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T23:01:26Z"
+    "publishedAt": "2026-12-09T09:24:40Z"
   },
   {
     "id": "news-bd005f06addb",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T23:01:26Z"
+    "publishedAt": "2026-12-09T09:24:40Z"
   },
   {
     "id": "news-755fa9975d46",
@@ -57,7 +57,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T23:01:26Z"
+    "publishedAt": "2026-12-09T09:24:40Z"
   },
   {
     "id": "news-e3dfb564b802",
@@ -67,7 +67,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-08T23:01:26Z"
+    "publishedAt": "2026-12-09T09:24:40Z"
+  },
+  {
+    "id": "news-b5c44bff1a21",
+    "title": "Designing deep-learning models that require less memory and power when deployed",
+    "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-09T05:00:00Z"
   },
   {
     "id": "news-607e59b8f630",
@@ -468,15 +478,5 @@
     "source": "NVIDIA",
     "category": "AI",
     "publishedAt": "2026-12-03T16:00:33Z"
-  },
-  {
-    "id": "news-c794660dc50f",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/molmo3",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-03T15:55:32Z"
   }
 ]
