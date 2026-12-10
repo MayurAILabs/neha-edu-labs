@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T00:33:03Z"
+    "publishedAt": "2026-12-10T14:59:54Z"
   },
   {
     "id": "news-bd005f06addb",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T00:33:03Z"
+    "publishedAt": "2026-12-10T14:59:54Z"
   },
   {
     "id": "news-755fa9975d46",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T00:33:03Z"
+    "publishedAt": "2026-12-10T14:59:54Z"
   },
   {
     "id": "news-e3dfb564b802",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T00:33:03Z"
+    "publishedAt": "2026-12-10T14:59:54Z"
   },
   {
     "id": "news-24de2de7da99",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T00:33:03Z"
+    "publishedAt": "2026-12-10T14:59:54Z"
   },
   {
     "id": "news-4e24ea4dfd36",
@@ -57,7 +57,67 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T00:33:03Z"
+    "publishedAt": "2026-12-10T14:59:54Z"
+  },
+  {
+    "id": "news-26704865ba4f",
+    "title": "Honoring human rights defenders",
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-10T14:00:00Z"
+  },
+  {
+    "id": "news-59e896b56ef6",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-10T13:59:25Z"
+  },
+  {
+    "id": "news-2a964702e794",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-10T09:18:08Z"
+  },
+  {
+    "id": "news-2443fe47d4ad",
+    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+    "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-10T05:00:00Z"
+  },
+  {
+    "id": "news-b25cf17518b7",
+    "title": "GitHub availability report: November 2026",
+    "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-10T01:36:41Z"
+  },
+  {
+    "id": "news-3b535143f8aa",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-10T00:00:00Z"
   },
   {
     "id": "news-ede7fc8631d5",
@@ -418,65 +478,5 @@
     "source": "Python Insider",
     "category": "Programming",
     "publishedAt": "2026-12-08T00:00:00Z"
-  },
-  {
-    "id": "news-9dc88386aad0",
-    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.…",
-    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-07T23:05:46Z"
-  },
-  {
-    "id": "news-f54128ca3bfc",
-    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-    "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and…",
-    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-07T22:09:17Z"
-  },
-  {
-    "id": "news-7bee32cfa5b2",
-    "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
-    "summary": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems?That’s a question the 2026 GenAI for Good Challenge seeks…",
-    "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-07T19:00:01Z"
-  },
-  {
-    "id": "news-be4a6b22ba43",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-07T18:00:00Z"
-  },
-  {
-    "id": "news-0d5f0719e6b2",
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot…",
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-07T16:54:29Z"
-  },
-  {
-    "id": "news-e5c74e5545c1",
-    "title": "What does it mean to be a scientist in a world with AI?",
-    "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-    "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-07T14:00:00Z"
   }
 ]
