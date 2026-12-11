@@ -7,17 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T14:59:54Z"
-  },
-  {
-    "id": "news-bd005f06addb",
-    "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
-    "summary": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout…",
-    "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-10T14:59:54Z"
+    "publishedAt": "2026-12-11T07:32:47Z"
   },
   {
     "id": "news-755fa9975d46",
@@ -27,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T14:59:54Z"
+    "publishedAt": "2026-12-11T07:32:47Z"
   },
   {
     "id": "news-e3dfb564b802",
@@ -37,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T14:59:54Z"
+    "publishedAt": "2026-12-11T07:32:47Z"
   },
   {
     "id": "news-24de2de7da99",
@@ -47,13 +37,133 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-10T14:59:54Z"
+    "publishedAt": "2026-12-11T07:32:47Z"
   },
   {
     "id": "news-4e24ea4dfd36",
     "title": "What's new in TensorFlow 2.22",
     "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
     "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-11T07:32:47Z"
+  },
+  {
+    "id": "news-ee18bbf92c7c",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-11T07:32:47Z"
+  },
+  {
+    "id": "news-55d125d93b23",
+    "title": "Update on the May 2026 GitHub security incident",
+    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-10T22:01:44Z"
+  },
+  {
+    "id": "news-d144f5d457de",
+    "title": "The Open Data Behind Nemotron Models",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-10T19:15:09Z"
+  },
+  {
+    "id": "news-1bfd07aab824",
+    "title": "Accurate, robust transcription for real-world audio",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-10T17:06:40Z"
+  },
+  {
+    "id": "news-baf7193e75c1",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "NVIDIA",
+    "category": "AI",
+    "publishedAt": "2026-12-10T17:00:35Z"
+  },
+  {
+    "id": "news-d6611e3edd57",
+    "title": "New updates to SynthID Detector",
+    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-10T17:00:00Z"
+  },
+  {
+    "id": "news-6f49eb95de11",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-10T17:00:00Z"
+  },
+  {
+    "id": "news-e3583bb0345f",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-10T17:00:00Z"
+  },
+  {
+    "id": "news-3f30a6934e72",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-10T16:00:00Z"
+  },
+  {
+    "id": "news-cf110853a2fa",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-10T15:05:52Z"
+  },
+  {
+    "id": "news-6038bf24f14a",
+    "title": "Investing in San Francisco",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-10T15:00:00Z"
+  },
+  {
+    "id": "news-bd005f06addb",
+    "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+    "summary": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout…",
+    "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -80,6 +190,16 @@
     "publishedAt": "2026-12-10T13:59:25Z"
   },
   {
+    "id": "news-869e6acd58c4",
+    "title": "Additional privacy information for Australian users",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-10T12:00:00Z"
+  },
+  {
     "id": "news-2a964702e794",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "summary": "Latest update from Hugging Face.",
@@ -88,6 +208,16 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-10T09:18:08Z"
+  },
+  {
+    "id": "news-f21ee4ef23ad",
+    "title": "Reconstructing molecular structures with AI",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-10T08:00:00Z"
   },
   {
     "id": "news-2443fe47d4ad",
@@ -114,6 +244,26 @@
     "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
     "summary": "Latest update from Hugging Face.",
     "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "news-349bca1a08cc",
+    "title": "Phonon TTS now speaks 15 languages",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "news-f213d469e569",
+    "title": "Accelerating Color’s beta development with open models",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/color-speech",
     "image": "assets/images/news/cat-ai.svg",
     "source": "Hugging Face",
     "category": "AI",
@@ -328,155 +478,5 @@
     "source": "MIT News — AI",
     "category": "AI",
     "publishedAt": "2026-12-08T21:50:00Z"
-  },
-  {
-    "id": "news-170c13f7447a",
-    "title": "Secure your repository in two minutes with gh secure",
-    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
-    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-08T20:06:26Z"
-  },
-  {
-    "id": "news-7f54199f24ce",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-08T20:06:21Z"
-  },
-  {
-    "id": "news-32a73805d662",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-08T18:00:00Z"
-  },
-  {
-    "id": "news-6beea8712156",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-08T17:00:00Z"
-  },
-  {
-    "id": "news-2539737451c2",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-08T17:00:00Z"
-  },
-  {
-    "id": "news-f86062a39cd2",
-    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-    "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps…",
-    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-08T16:12:03Z"
-  },
-  {
-    "id": "news-00e8920eed20",
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "summary": "Latest update from Google DeepMind.",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-08T14:20:38Z"
-  },
-  {
-    "id": "news-9ae1b1955369",
-    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-    "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-08T11:36:31Z"
-  },
-  {
-    "id": "news-df307ca0c877",
-    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-    "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
-    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-08T11:36:31Z"
-  },
-  {
-    "id": "news-b77c89193639",
-    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
-    "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and…",
-    "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-08T11:36:31Z"
-  },
-  {
-    "id": "news-e241a3925d2b",
-    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-    "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like…",
-    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-08T11:36:31Z"
-  },
-  {
-    "id": "news-cc87b25e8611",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-08T08:00:00Z"
-  },
-  {
-    "id": "news-9d8294588bf0",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-08T05:00:00Z"
-  },
-  {
-    "id": "news-58b934a41ffd",
-    "title": "Post-quantum SSH on the Hub",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-08T00:00:00Z"
-  },
-  {
-    "id": "news-085481b92179",
-    "title": "Python 3.15.3 and 3.14.11 are out",
-    "summary": "Get yer bug fixes",
-    "url": "https://blog.python.org/2026/12/python-3153-31411/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Python Insider",
-    "category": "Programming",
-    "publishedAt": "2026-12-08T00:00:00Z"
   }
 ]
