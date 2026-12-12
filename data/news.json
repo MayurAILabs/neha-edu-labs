@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-11T07:32:47Z"
+    "publishedAt": "2026-12-12T01:06:23Z"
   },
   {
     "id": "news-755fa9975d46",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-11T07:32:47Z"
+    "publishedAt": "2026-12-12T01:06:23Z"
   },
   {
     "id": "news-e3dfb564b802",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-11T07:32:47Z"
+    "publishedAt": "2026-12-12T01:06:23Z"
   },
   {
     "id": "news-24de2de7da99",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-11T07:32:47Z"
+    "publishedAt": "2026-12-12T01:06:23Z"
   },
   {
     "id": "news-4e24ea4dfd36",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-11T07:32:47Z"
+    "publishedAt": "2026-12-12T01:06:23Z"
   },
   {
     "id": "news-ee18bbf92c7c",
@@ -57,7 +57,77 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-11T07:32:47Z"
+    "publishedAt": "2026-12-12T01:06:23Z"
+  },
+  {
+    "id": "news-28ca923624da",
+    "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+    "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and…",
+    "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-11T19:00:01Z"
+  },
+  {
+    "id": "news-a0beaac744c1",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-11T19:00:00Z"
+  },
+  {
+    "id": "news-34019ad79910",
+    "title": "Easing power grid congestion",
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-11T14:59:34Z"
+  },
+  {
+    "id": "news-704abe9d6f54",
+    "title": "Humans Have Rights. Machines Do Not",
+    "summary": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself…",
+    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-11T13:06:01Z"
+  },
+  {
+    "id": "news-e9e709dd7903",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "news-51f2b3cffcab",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "news-347d71f1c41d",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-11T00:00:00Z"
   },
   {
     "id": "news-55d125d93b23",
@@ -408,75 +478,5 @@
     "source": "MIT News — AI",
     "category": "AI",
     "publishedAt": "2026-12-09T11:30:00Z"
-  },
-  {
-    "id": "news-5b1833f70796",
-    "title": "A better way to identify unknown molecules",
-    "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-09T10:00:00Z"
-  },
-  {
-    "id": "news-6ca0717fa190",
-    "title": "Catch token misuse with Agent Anomaly Detection",
-    "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes,…",
-    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-09T09:24:40Z"
-  },
-  {
-    "id": "news-73c21b76975d",
-    "title": "Longitudinal simulations for evaluating AI health agents",
-    "summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage…",
-    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-09T09:24:40Z"
-  },
-  {
-    "id": "news-e76431827bf2",
-    "title": "How much water and electricity does AI use?",
-    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-09T09:00:00Z"
-  },
-  {
-    "id": "news-b5c44bff1a21",
-    "title": "Designing deep-learning models that require less memory and power when deployed",
-    "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-09T05:00:00Z"
-  },
-  {
-    "id": "news-26005cd2c688",
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/recall-eval",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-09T00:00:00Z"
-  },
-  {
-    "id": "news-607e59b8f630",
-    "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-    "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
-    "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-08T21:50:00Z"
   }
 ]
