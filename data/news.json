@@ -1,5 +1,115 @@
 [
   {
+    "id": "news-ee18bbf92c7c",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T22:52:31Z"
+  },
+  {
+    "id": "news-6287cec5a9b1",
+    "title": "Tuning evaluation metrics to your agent's domain",
+    "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to…",
+    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T22:52:31Z"
+  },
+  {
+    "id": "news-d5bd98d9dddb",
+    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+    "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and…",
+    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T22:52:31Z"
+  },
+  {
+    "id": "news-17068c1039fa",
+    "title": "Google AI Studio: Publish more, see your data, track usage",
+    "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic…",
+    "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T22:52:31Z"
+  },
+  {
+    "id": "news-7c1570426ce8",
+    "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+    "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
+    "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T22:52:31Z"
+  },
+  {
+    "id": "news-0f9445ae2346",
+    "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+    "summary": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and…",
+    "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T22:52:31Z"
+  },
+  {
+    "id": "news-1b0d3f6ab7d7",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-16T20:03:38Z"
+  },
+  {
+    "id": "news-0a53828ac41d",
+    "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+    "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a…",
+    "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-16T19:00:01Z"
+  },
+  {
+    "id": "news-f3c823453d69",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T17:31:44Z"
+  },
+  {
+    "id": "news-486cd75f8f63",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-16T16:00:35Z"
+  },
+  {
+    "id": "news-49d14c1f92e5",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-16T16:00:00Z"
+  },
+  {
     "id": "news-24de2de7da99",
     "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
     "summary": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop…",
@@ -14,46 +124,6 @@
     "title": "What's new in TensorFlow 2.22",
     "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
     "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-16T15:46:07Z"
-  },
-  {
-    "id": "news-ee18bbf92c7c",
-    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
-    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-16T15:46:07Z"
-  },
-  {
-    "id": "news-6287cec5a9b1",
-    "title": "Tuning evaluation metrics to your agent's domain",
-    "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to…",
-    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-16T15:46:07Z"
-  },
-  {
-    "id": "news-d5bd98d9dddb",
-    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
-    "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and…",
-    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-16T15:46:07Z"
-  },
-  {
-    "id": "news-17068c1039fa",
-    "title": "Google AI Studio: Publish more, see your data, track usage",
-    "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic…",
-    "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -86,6 +156,16 @@
     "url": "https://huggingface.co/blog/tokenizers-v1-release",
     "image": "assets/images/news/cat-ai.svg",
     "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-16T00:00:00Z"
+  },
+  {
+    "id": "news-4c652b419848",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-16T00:00:00Z"
   },
@@ -398,85 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "news-9c6dcac455d4",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "news-a4c73d395d72",
-    "title": "Stable ABI for Free-Threaded Builds",
-    "summary": "Latest update from Python Insider.",
-    "url": "https://blog.python.org/2026/12/abi3t/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Python Insider",
-    "category": "Programming",
-    "publishedAt": "2026-12-14T00:00:00Z"
-  },
-  {
-    "id": "news-28ca923624da",
-    "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-    "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and…",
-    "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-11T19:00:01Z"
-  },
-  {
-    "id": "news-a0beaac744c1",
-    "title": "Introducing GPT‑6.3 Astra",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-11T19:00:00Z"
-  },
-  {
-    "id": "news-34019ad79910",
-    "title": "Easing power grid congestion",
-    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-11T14:59:34Z"
-  },
-  {
-    "id": "news-704abe9d6f54",
-    "title": "Humans Have Rights. Machines Do Not.",
-    "summary": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself…",
-    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-11T13:06:01Z"
-  },
-  {
-    "id": "news-e9e709dd7903",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-11T00:00:00Z"
-  },
-  {
-    "id": "news-51f2b3cffcab",
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/training-swarms-part-2",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-11T00:00:00Z"
   }
 ]
