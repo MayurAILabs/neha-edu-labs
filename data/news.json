@@ -1,5 +1,205 @@
 [
   {
+    "id": "news-24de2de7da99",
+    "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+    "summary": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop…",
+    "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T04:04:22Z"
+  },
+  {
+    "id": "news-4e24ea4dfd36",
+    "title": "What's new in TensorFlow 2.22",
+    "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T04:04:22Z"
+  },
+  {
+    "id": "news-ee18bbf92c7c",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T04:04:22Z"
+  },
+  {
+    "id": "news-6287cec5a9b1",
+    "title": "Tuning evaluation metrics to your agent's domain",
+    "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to…",
+    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T04:04:22Z"
+  },
+  {
+    "id": "news-d5bd98d9dddb",
+    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+    "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and…",
+    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T04:04:22Z"
+  },
+  {
+    "id": "news-17068c1039fa",
+    "title": "Google AI Studio: Publish more, see your data, track usage",
+    "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic…",
+    "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-16T04:04:22Z"
+  },
+  {
+    "id": "news-c89a305ded37",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-15T18:01:30Z"
+  },
+  {
+    "id": "news-0eed3d618a97",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-15T18:00:53Z"
+  },
+  {
+    "id": "news-3234257a61f6",
+    "title": "The judgement bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-15T18:00:00Z"
+  },
+  {
+    "id": "news-4474ad40f155",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-15T18:00:00Z"
+  },
+  {
+    "id": "news-cfa097ca476c",
+    "title": "A more helpful creative agent in Google Flow",
+    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-15T18:00:00Z"
+  },
+  {
+    "id": "news-c082269cff0e",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-15T17:53:30Z"
+  },
+  {
+    "id": "news-4655025a1918",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-15T17:30:00Z"
+  },
+  {
+    "id": "news-1f0500997857",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding…",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-15T16:00:00Z"
+  },
+  {
+    "id": "news-ba2aeecae33d",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-15T15:47:52Z"
+  },
+  {
+    "id": "news-7b1a45eb0a6a",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-15T15:13:08Z"
+  },
+  {
+    "id": "news-a4534d543522",
+    "title": "How scientists really use AI, according to new data",
+    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-15T15:00:00Z"
+  },
+  {
+    "id": "news-77ed80f7ef22",
+    "title": "3 things we learned from 60 million AI interactions",
+    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-15T14:00:00Z"
+  },
+  {
+    "id": "news-ff2380d1c077",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-15T09:55:26Z"
+  },
+  {
+    "id": "news-8d47848fd503",
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects,…",
+    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-15T09:00:02Z"
+  },
+  {
     "id": "news-755fa9975d46",
     "title": "Securing machine-to-machine access to Gemini Enterprise agents",
     "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication…",
@@ -10,54 +210,54 @@
     "publishedAt": "2026-12-15T08:14:33Z"
   },
   {
-    "id": "news-24de2de7da99",
-    "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
-    "summary": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop…",
-    "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-15T08:14:33Z"
+    "id": "news-b998739adf02",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-15T08:00:00Z"
   },
   {
-    "id": "news-4e24ea4dfd36",
-    "title": "What's new in TensorFlow 2.22",
-    "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
-    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-15T08:14:33Z"
+    "id": "news-6276ecf02783",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-15T06:00:00Z"
   },
   {
-    "id": "news-ee18bbf92c7c",
-    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
-    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-15T08:14:33Z"
+    "id": "news-1c1029e3ac6a",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-15T00:00:00Z"
   },
   {
-    "id": "news-6287cec5a9b1",
-    "title": "Tuning evaluation metrics to your agent's domain",
-    "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to…",
-    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-15T08:14:33Z"
+    "id": "news-a914997cff1f",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-15T00:00:00Z"
   },
   {
-    "id": "news-d5bd98d9dddb",
-    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
-    "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and…",
-    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "id": "news-41b844c3ebbe",
+    "title": "Python 3.16.0 alpha 3 is now available",
+    "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
+    "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
     "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
+    "source": "Python Insider",
     "category": "Programming",
-    "publishedAt": "2026-12-15T08:14:33Z"
+    "publishedAt": "2026-12-15T00:00:00Z"
   },
   {
     "id": "news-91f25bb73689",
@@ -221,7 +421,7 @@
   },
   {
     "id": "news-704abe9d6f54",
-    "title": "Humans Have Rights. Machines Do Not",
+    "title": "Humans Have Rights. Machines Do Not.",
     "summary": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself…",
     "url": "https://spectrum.ieee.org/human-vs-machine-rights",
     "image": "assets/images/news/cat-engineering.svg",
@@ -278,205 +478,5 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-10T19:15:09Z"
-  },
-  {
-    "id": "news-1bfd07aab824",
-    "title": "Accurate, robust transcription for real-world audio",
-    "summary": "Latest update from Google DeepMind.",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-10T17:06:40Z"
-  },
-  {
-    "id": "news-baf7193e75c1",
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-10T17:00:35Z"
-  },
-  {
-    "id": "news-d6611e3edd57",
-    "title": "New updates to SynthID Detector",
-    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-10T17:00:00Z"
-  },
-  {
-    "id": "news-6f49eb95de11",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-10T17:00:00Z"
-  },
-  {
-    "id": "news-e3583bb0345f",
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-10T17:00:00Z"
-  },
-  {
-    "id": "news-3f30a6934e72",
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-10T16:00:00Z"
-  },
-  {
-    "id": "news-cf110853a2fa",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-10T15:05:52Z"
-  },
-  {
-    "id": "news-6038bf24f14a",
-    "title": "Investing in San Francisco",
-    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-10T15:00:00Z"
-  },
-  {
-    "id": "news-bd005f06addb",
-    "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
-    "summary": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout…",
-    "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-10T14:59:54Z"
-  },
-  {
-    "id": "news-26704865ba4f",
-    "title": "Honoring human rights defenders",
-    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-10T14:00:00Z"
-  },
-  {
-    "id": "news-59e896b56ef6",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-10T13:59:25Z"
-  },
-  {
-    "id": "news-869e6acd58c4",
-    "title": "Additional privacy information for Australian users",
-    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "url": "https://openai.com/policies/au-privacy-information",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-10T12:00:00Z"
-  },
-  {
-    "id": "news-2a964702e794",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-10T09:18:08Z"
-  },
-  {
-    "id": "news-f21ee4ef23ad",
-    "title": "Reconstructing molecular structures with AI",
-    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-10T08:00:00Z"
-  },
-  {
-    "id": "news-2443fe47d4ad",
-    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-    "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
-    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-10T05:00:00Z"
-  },
-  {
-    "id": "news-b25cf17518b7",
-    "title": "GitHub availability report: November 2026",
-    "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
-    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-10T01:36:41Z"
-  },
-  {
-    "id": "news-3b535143f8aa",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-10T00:00:00Z"
-  },
-  {
-    "id": "news-349bca1a08cc",
-    "title": "Phonon TTS now speaks 15 languages",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/phonon-15-languages",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-10T00:00:00Z"
-  },
-  {
-    "id": "news-f213d469e569",
-    "title": "Accelerating Color’s beta development with open models",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/color-speech",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-10T00:00:00Z"
-  },
-  {
-    "id": "news-ede7fc8631d5",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-09T22:30:00Z"
   }
 ]
