@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-16T04:04:22Z"
+    "publishedAt": "2026-12-16T15:46:07Z"
   },
   {
     "id": "news-4e24ea4dfd36",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-16T04:04:22Z"
+    "publishedAt": "2026-12-16T15:46:07Z"
   },
   {
     "id": "news-ee18bbf92c7c",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-16T04:04:22Z"
+    "publishedAt": "2026-12-16T15:46:07Z"
   },
   {
     "id": "news-6287cec5a9b1",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-16T04:04:22Z"
+    "publishedAt": "2026-12-16T15:46:07Z"
   },
   {
     "id": "news-d5bd98d9dddb",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-16T04:04:22Z"
+    "publishedAt": "2026-12-16T15:46:07Z"
   },
   {
     "id": "news-17068c1039fa",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-16T04:04:22Z"
+    "publishedAt": "2026-12-16T15:46:07Z"
+  },
+  {
+    "id": "news-19e31c1d63ba",
+    "title": "Hugging Face Memo Series",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-16T12:20:44Z"
+  },
+  {
+    "id": "news-bab42aca1526",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-16T00:00:00Z"
+  },
+  {
+    "id": "news-f258e33b5eb5",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-16T00:00:00Z"
   },
   {
     "id": "news-c89a305ded37",
@@ -448,35 +478,5 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-11T00:00:00Z"
-  },
-  {
-    "id": "news-347d71f1c41d",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/hf-s3ream",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-11T00:00:00Z"
-  },
-  {
-    "id": "news-55d125d93b23",
-    "title": "Update on the May 2026 GitHub security incident",
-    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
-    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-10T22:01:44Z"
-  },
-  {
-    "id": "news-d144f5d457de",
-    "title": "The Open Data Behind Nemotron Models",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-10T19:15:09Z"
   }
 ]
