@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T02:58:50Z"
+    "publishedAt": "2026-12-17T09:29:46Z"
   },
   {
     "id": "news-6287cec5a9b1",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T02:58:50Z"
+    "publishedAt": "2026-12-17T09:29:46Z"
   },
   {
     "id": "news-d5bd98d9dddb",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T02:58:50Z"
+    "publishedAt": "2026-12-17T09:29:46Z"
   },
   {
     "id": "news-17068c1039fa",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T02:58:50Z"
+    "publishedAt": "2026-12-17T09:29:46Z"
   },
   {
     "id": "news-7c1570426ce8",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T02:58:50Z"
+    "publishedAt": "2026-12-17T09:29:46Z"
   },
   {
     "id": "news-0f9445ae2346",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T02:58:50Z"
+    "publishedAt": "2026-12-17T09:29:46Z"
+  },
+  {
+    "id": "news-3bf7f4bcfffb",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-17T00:00:00Z"
   },
   {
     "id": "news-1b0d3f6ab7d7",
@@ -468,15 +478,5 @@
     "source": "Google Developers",
     "category": "Programming",
     "publishedAt": "2026-12-14T10:25:55Z"
-  },
-  {
-    "id": "news-b14c2b6f4293",
-    "title": "How teams across MIXI build software with Codex",
-    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-14T00:00:00Z"
   }
 ]
