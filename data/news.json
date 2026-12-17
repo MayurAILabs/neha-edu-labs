@@ -1,15 +1,5 @@
 [
   {
-    "id": "news-ee18bbf92c7c",
-    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
-    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-17T09:29:46Z"
-  },
-  {
     "id": "news-6287cec5a9b1",
     "title": "Tuning evaluation metrics to your agent's domain",
     "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to…",
@@ -17,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T09:29:46Z"
+    "publishedAt": "2026-12-17T16:14:38Z"
   },
   {
     "id": "news-d5bd98d9dddb",
@@ -27,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T09:29:46Z"
+    "publishedAt": "2026-12-17T16:14:38Z"
   },
   {
     "id": "news-17068c1039fa",
@@ -37,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T09:29:46Z"
+    "publishedAt": "2026-12-17T16:14:38Z"
   },
   {
     "id": "news-7c1570426ce8",
@@ -47,13 +37,43 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T09:29:46Z"
+    "publishedAt": "2026-12-17T16:14:38Z"
   },
   {
     "id": "news-0f9445ae2346",
     "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
     "summary": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and…",
     "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-17T16:14:38Z"
+  },
+  {
+    "id": "news-eefcfcb858ef",
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A…",
+    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-17T16:14:38Z"
+  },
+  {
+    "id": "news-9536f9f14d79",
+    "title": "What artists taught us about creative tools in 2026",
+    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-17T14:00:00Z"
+  },
+  {
+    "id": "news-ee18bbf92c7c",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -66,6 +86,16 @@
     "url": "https://openai.com/business/customer-stories/perfectted",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "news-824bc9422260",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-17T00:00:00Z"
   },
@@ -448,35 +478,5 @@
     "source": "NVIDIA",
     "category": "AI",
     "publishedAt": "2026-12-14T17:00:57Z"
-  },
-  {
-    "id": "news-763f7b94f118",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-    "url": "https://openai.com/index/preserving-human-understanding",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-14T12:00:00Z"
-  },
-  {
-    "id": "news-e9a9b74b8077",
-    "title": "Bringing Health AI to the Edge with MedGemma 2",
-    "summary": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly…",
-    "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-14T10:25:55Z"
-  },
-  {
-    "id": "news-e3dfb564b802",
-    "title": "On-device structured decisions in Google AI Edge Gallery",
-    "summary": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in…",
-    "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-14T10:25:55Z"
   }
 ]
