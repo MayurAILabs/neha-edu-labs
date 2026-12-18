@@ -1,5 +1,95 @@
 [
   {
+    "id": "news-eefcfcb858ef",
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A…",
+    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T18:36:39Z"
+  },
+  {
+    "id": "news-add5d60c1258",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "summary": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the…",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T18:36:39Z"
+  },
+  {
+    "id": "news-622e0c850c2c",
+    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+    "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e…",
+    "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T18:36:39Z"
+  },
+  {
+    "id": "news-535a1840dabf",
+    "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+    "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It…",
+    "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T18:36:39Z"
+  },
+  {
+    "id": "news-9beb95bad27f",
+    "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+    "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers…",
+    "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T18:36:39Z"
+  },
+  {
+    "id": "news-9efaeac36b91",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T18:36:39Z"
+  },
+  {
+    "id": "news-632eb9575a93",
+    "title": "Concerto Biosciences is tapping into the power of microbial communities",
+    "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+    "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "news-d5a31a414001",
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "news-5e8123047fa4",
+    "title": "Why Tonga Is Betting on Underwater Volcano Power",
+    "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy…",
+    "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-18T14:00:01Z"
+  },
+  {
     "id": "news-d5bd98d9dddb",
     "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
     "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and…",
@@ -40,24 +130,24 @@
     "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
-    "id": "news-eefcfcb858ef",
-    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A…",
-    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-18T13:36:17Z"
+    "id": "news-d7e1ba763c15",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T08:00:00Z"
   },
   {
-    "id": "news-add5d60c1258",
-    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-    "summary": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the…",
-    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-18T13:36:17Z"
+    "id": "news-3aeade938fba",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T08:00:00Z"
   },
   {
     "id": "news-e86c773126ef",
@@ -76,6 +166,16 @@
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
     "image": "assets/images/news/cat-ai.svg",
     "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "news-73dd2a7b8870",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-18T00:00:00Z"
   },
@@ -378,105 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-15T18:00:00Z"
-  },
-  {
-    "id": "news-cfa097ca476c",
-    "title": "A more helpful creative agent in Google Flow",
-    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-15T18:00:00Z"
-  },
-  {
-    "id": "news-c082269cff0e",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "Latest update from Google DeepMind.",
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-15T17:53:30Z"
-  },
-  {
-    "id": "news-4655025a1918",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-15T17:30:00Z"
-  },
-  {
-    "id": "news-1f0500997857",
-    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding…",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-15T16:00:00Z"
-  },
-  {
-    "id": "news-ba2aeecae33d",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-15T15:47:52Z"
-  },
-  {
-    "id": "news-7b1a45eb0a6a",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-15T15:13:08Z"
-  },
-  {
-    "id": "news-a4534d543522",
-    "title": "How scientists really use AI, according to new data",
-    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-15T15:00:00Z"
-  },
-  {
-    "id": "news-77ed80f7ef22",
-    "title": "3 things we learned from 60 million AI interactions",
-    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-15T14:00:00Z"
-  },
-  {
-    "id": "news-ff2380d1c077",
-    "title": "Gemini Decision 2: A frontier decision model",
-    "summary": "Latest update from Google DeepMind.",
-    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-15T09:55:26Z"
-  },
-  {
-    "id": "news-8d47848fd503",
-    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-    "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects,…",
-    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-15T09:00:02Z"
   }
 ]
