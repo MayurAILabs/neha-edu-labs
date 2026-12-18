@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T18:36:39Z"
+    "publishedAt": "2026-12-18T22:36:50Z"
   },
   {
     "id": "news-add5d60c1258",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T18:36:39Z"
+    "publishedAt": "2026-12-18T22:36:50Z"
   },
   {
     "id": "news-622e0c850c2c",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T18:36:39Z"
+    "publishedAt": "2026-12-18T22:36:50Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T18:36:39Z"
+    "publishedAt": "2026-12-18T22:36:50Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T18:36:39Z"
+    "publishedAt": "2026-12-18T22:36:50Z"
   },
   {
     "id": "news-9efaeac36b91",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T18:36:39Z"
+    "publishedAt": "2026-12-18T22:36:50Z"
+  },
+  {
+    "id": "news-6ce5fb37d4f4",
+    "title": "Powering Progress With Renewable Energy",
+    "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.That’s why Wei Jen Lee…",
+    "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-18T19:00:01Z"
   },
   {
     "id": "news-632eb9575a93",
@@ -77,6 +87,16 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "GitHub Blog",
     "category": "Programming",
+    "publishedAt": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "news-2311d667b147",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
     "publishedAt": "2026-12-18T16:00:00Z"
   },
   {
@@ -130,6 +150,16 @@
     "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
+    "id": "news-7937d54a3be5",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T11:30:00Z"
+  },
+  {
     "id": "news-d7e1ba763c15",
     "title": "How we built Intelligent UI in ChatGPT",
     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
@@ -174,6 +204,16 @@
     "title": "Market beyond your means",
     "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
     "url": "https://openai.com/index/market-beyond-your-means",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "news-d89c0cd582d7",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
     "category": "AI",
@@ -438,45 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-16T00:00:00Z"
-  },
-  {
-    "id": "news-c89a305ded37",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "summary": "Latest update from Google DeepMind.",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-15T18:01:30Z"
-  },
-  {
-    "id": "news-0eed3d618a97",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-15T18:00:53Z"
-  },
-  {
-    "id": "news-3234257a61f6",
-    "title": "The judgement bubble",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-15T18:00:00Z"
-  },
-  {
-    "id": "news-4474ad40f155",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-15T18:00:00Z"
   }
 ]
