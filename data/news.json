@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T20:54:50Z"
+    "publishedAt": "2026-12-18T00:09:48Z"
   },
   {
     "id": "news-17068c1039fa",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T20:54:50Z"
+    "publishedAt": "2026-12-18T00:09:48Z"
   },
   {
     "id": "news-7c1570426ce8",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T20:54:50Z"
+    "publishedAt": "2026-12-18T00:09:48Z"
   },
   {
     "id": "news-0f9445ae2346",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T20:54:50Z"
+    "publishedAt": "2026-12-18T00:09:48Z"
   },
   {
     "id": "news-eefcfcb858ef",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T20:54:50Z"
+    "publishedAt": "2026-12-18T00:09:48Z"
   },
   {
     "id": "news-add5d60c1258",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-17T20:54:50Z"
+    "publishedAt": "2026-12-18T00:09:48Z"
+  },
+  {
+    "id": "news-60eecbf2d5b0",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion…",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-17T23:34:10Z"
+  },
+  {
+    "id": "news-59f1bf3e6f68",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-17T22:51:03Z"
+  },
+  {
+    "id": "news-4f53b7c642df",
+    "title": "To adapt an AI model to a small device, keep its training notes concise",
+    "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-17T21:00:00Z"
   },
   {
     "id": "news-826ff95d406e",
@@ -448,35 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-15T08:00:00Z"
-  },
-  {
-    "id": "news-6276ecf02783",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-15T06:00:00Z"
-  },
-  {
-    "id": "news-1c1029e3ac6a",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/diffusersjs",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-15T00:00:00Z"
-  },
-  {
-    "id": "news-a914997cff1f",
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/phonon-small",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-15T00:00:00Z"
   }
 ]
