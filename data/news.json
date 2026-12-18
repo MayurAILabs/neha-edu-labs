@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T06:10:51Z"
+    "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
     "id": "news-17068c1039fa",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T06:10:51Z"
+    "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
     "id": "news-7c1570426ce8",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T06:10:51Z"
+    "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
     "id": "news-0f9445ae2346",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T06:10:51Z"
+    "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
     "id": "news-eefcfcb858ef",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T06:10:51Z"
+    "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
     "id": "news-add5d60c1258",
@@ -57,7 +57,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T06:10:51Z"
+    "publishedAt": "2026-12-18T13:36:17Z"
   },
   {
     "id": "news-e86c773126ef",
@@ -68,6 +68,16 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-18T05:00:13Z"
+  },
+  {
+    "id": "news-2bce7c1a0227",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-18T00:00:00Z"
   },
   {
     "id": "news-60eecbf2d5b0",
@@ -468,15 +478,5 @@
     "source": "IEEE Spectrum",
     "category": "Engineering",
     "publishedAt": "2026-12-15T09:00:02Z"
-  },
-  {
-    "id": "news-755fa9975d46",
-    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
-    "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication…",
-    "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-15T08:14:33Z"
   }
 ]
