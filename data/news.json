@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T22:36:50Z"
+    "publishedAt": "2026-12-19T01:52:08Z"
   },
   {
     "id": "news-add5d60c1258",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T22:36:50Z"
+    "publishedAt": "2026-12-19T01:52:08Z"
   },
   {
     "id": "news-622e0c850c2c",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T22:36:50Z"
+    "publishedAt": "2026-12-19T01:52:08Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T22:36:50Z"
+    "publishedAt": "2026-12-19T01:52:08Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T22:36:50Z"
+    "publishedAt": "2026-12-19T01:52:08Z"
   },
   {
     "id": "news-9efaeac36b91",
@@ -57,7 +57,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-18T22:36:50Z"
+    "publishedAt": "2026-12-19T01:52:08Z"
   },
   {
     "id": "news-6ce5fb37d4f4",
@@ -214,6 +214,26 @@
     "title": "From better models to faster inference with Etched",
     "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
     "url": "https://openai.com/index/faster-inference-with-etched",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "news-82e2ef08ecd1",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "news-d0c14dbf5a76",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "url": "https://openai.com/business/customer-stories/qodo",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
     "category": "AI",
@@ -454,26 +474,6 @@
     "title": "How Deutsche Telekom turns conversation into connection",
     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-16T00:00:00Z"
-  },
-  {
-    "id": "news-f258e33b5eb5",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-16T00:00:00Z"
-  },
-  {
-    "id": "news-4c652b419848",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
     "category": "AI",
