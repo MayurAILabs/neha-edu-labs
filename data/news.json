@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-19T18:02:46Z"
+    "publishedAt": "2026-12-19T21:51:32Z"
   },
   {
     "id": "news-add5d60c1258",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-19T18:02:46Z"
+    "publishedAt": "2026-12-19T21:51:32Z"
   },
   {
     "id": "news-622e0c850c2c",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-19T18:02:46Z"
+    "publishedAt": "2026-12-19T21:51:32Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-19T18:02:46Z"
+    "publishedAt": "2026-12-19T21:51:32Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-19T18:02:46Z"
+    "publishedAt": "2026-12-19T21:51:32Z"
   },
   {
     "id": "news-9efaeac36b91",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-19T18:02:46Z"
+    "publishedAt": "2026-12-19T21:51:32Z"
+  },
+  {
+    "id": "news-1f38fae9d1a0",
+    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The…",
+    "url": "https://spectrum.ieee.org/california-deepfake-law",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-19T14:00:01Z"
   },
   {
     "id": "news-6ce5fb37d4f4",
@@ -468,15 +478,5 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-16T12:20:44Z"
-  },
-  {
-    "id": "news-bab42aca1526",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-16T00:00:00Z"
   }
 ]
