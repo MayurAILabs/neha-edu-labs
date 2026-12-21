@@ -1,15 +1,5 @@
 [
   {
-    "id": "news-eefcfcb858ef",
-    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A…",
-    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-21T16:34:17Z"
-  },
-  {
     "id": "news-add5d60c1258",
     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
     "summary": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the…",
@@ -17,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T16:34:17Z"
+    "publishedAt": "2026-12-21T23:25:50Z"
   },
   {
     "id": "news-622e0c850c2c",
@@ -27,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T16:34:17Z"
+    "publishedAt": "2026-12-21T23:25:50Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -37,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T16:34:17Z"
+    "publishedAt": "2026-12-21T23:25:50Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -47,13 +37,73 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T16:34:17Z"
+    "publishedAt": "2026-12-21T23:25:50Z"
   },
   {
     "id": "news-9efaeac36b91",
     "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
     "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
     "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-21T23:25:50Z"
+  },
+  {
+    "id": "news-ac68aaf927c9",
+    "title": "Using decision models with A2UI",
+    "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+    "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-21T23:25:50Z"
+  },
+  {
+    "id": "news-dc43c21127a5",
+    "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+    "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings.…",
+    "url": "https://spectrum.ieee.org/career",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-21T19:00:02Z"
+  },
+  {
+    "id": "news-a1a890e0b687",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-21T18:12:39Z"
+  },
+  {
+    "id": "news-67bc54ac341a",
+    "title": "Highlights from Git 2.98",
+    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on…",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-21T17:30:16Z"
+  },
+  {
+    "id": "news-d7185ea5b9e1",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-21T17:08:49Z"
+  },
+  {
+    "id": "news-eefcfcb858ef",
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A…",
+    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -67,6 +117,16 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "GitHub Blog",
     "category": "Programming",
+    "publishedAt": "2026-12-21T16:00:00Z"
+  },
+  {
+    "id": "news-7bf8937b38a7",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
     "publishedAt": "2026-12-21T16:00:00Z"
   },
   {
@@ -118,6 +178,16 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-21T05:44:00Z"
+  },
+  {
+    "id": "news-996a2b0ffaad",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-21T00:00:00Z"
   },
   {
     "id": "news-1f38fae9d1a0",
@@ -408,75 +478,5 @@
     "source": "Google Developers",
     "category": "Programming",
     "publishedAt": "2026-12-17T16:14:38Z"
-  },
-  {
-    "id": "news-9536f9f14d79",
-    "title": "What artists taught us about creative tools in 2026",
-    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-17T14:00:00Z"
-  },
-  {
-    "id": "news-ee18bbf92c7c",
-    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-    "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX…",
-    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-17T09:29:46Z"
-  },
-  {
-    "id": "news-3bf7f4bcfffb",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-17T00:00:00Z"
-  },
-  {
-    "id": "news-824bc9422260",
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/smolswarm",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-17T00:00:00Z"
-  },
-  {
-    "id": "news-2521eacaea28",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-17T00:00:00Z"
-  },
-  {
-    "id": "news-1b0d3f6ab7d7",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summary": "Latest update from Google DeepMind.",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google DeepMind",
-    "category": "AI",
-    "publishedAt": "2026-12-16T20:03:38Z"
-  },
-  {
-    "id": "news-0a53828ac41d",
-    "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
-    "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a…",
-    "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-16T19:00:01Z"
   }
 ]
