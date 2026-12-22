@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T23:25:50Z"
+    "publishedAt": "2026-12-22T05:24:19Z"
   },
   {
     "id": "news-622e0c850c2c",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T23:25:50Z"
+    "publishedAt": "2026-12-22T05:24:19Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T23:25:50Z"
+    "publishedAt": "2026-12-22T05:24:19Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T23:25:50Z"
+    "publishedAt": "2026-12-22T05:24:19Z"
   },
   {
     "id": "news-9efaeac36b91",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T23:25:50Z"
+    "publishedAt": "2026-12-22T05:24:19Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -57,7 +57,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-21T23:25:50Z"
+    "publishedAt": "2026-12-22T05:24:19Z"
   },
   {
     "id": "news-dc43c21127a5",
@@ -184,6 +184,16 @@
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-21T00:00:00Z"
+  },
+  {
+    "id": "news-1c9692f31592",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
     "category": "AI",
@@ -468,15 +478,5 @@
     "source": "Google AI Blog",
     "category": "AI",
     "publishedAt": "2026-12-17T17:00:00Z"
-  },
-  {
-    "id": "news-6287cec5a9b1",
-    "title": "Tuning evaluation metrics to your agent's domain",
-    "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to…",
-    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-17T16:14:38Z"
   }
 ]
