@@ -1,5 +1,105 @@
 [
   {
+    "id": "news-622e0c850c2c",
+    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+    "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e…",
+    "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T20:10:15Z"
+  },
+  {
+    "id": "news-535a1840dabf",
+    "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+    "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It…",
+    "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T20:10:15Z"
+  },
+  {
+    "id": "news-9beb95bad27f",
+    "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+    "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers…",
+    "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T20:10:15Z"
+  },
+  {
+    "id": "news-9efaeac36b91",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T20:10:15Z"
+  },
+  {
+    "id": "news-ac68aaf927c9",
+    "title": "Using decision models with A2UI",
+    "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+    "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T20:10:15Z"
+  },
+  {
+    "id": "news-28f42785e9c6",
+    "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+    "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
+    "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T20:10:15Z"
+  },
+  {
+    "id": "news-aeb6ccc70b9b",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "news-1e960c35a766",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-22T16:00:00Z"
+  },
+  {
+    "id": "news-f3e7113f70ed",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-22T14:02:46Z"
+  },
+  {
+    "id": "news-b59bd5503832",
+    "title": "AI’s Next New Thing Could Be an Old Idea",
+    "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard…",
+    "url": "https://spectrum.ieee.org/recurrent-neural-network",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-22T14:00:01Z"
+  },
+  {
     "id": "news-add5d60c1258",
     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
     "summary": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the…",
@@ -10,54 +110,14 @@
     "publishedAt": "2026-12-22T13:25:32Z"
   },
   {
-    "id": "news-622e0c850c2c",
-    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-    "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e…",
-    "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-22T13:25:32Z"
-  },
-  {
-    "id": "news-535a1840dabf",
-    "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-    "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It…",
-    "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-22T13:25:32Z"
-  },
-  {
-    "id": "news-9beb95bad27f",
-    "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-    "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers…",
-    "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-22T13:25:32Z"
-  },
-  {
-    "id": "news-9efaeac36b91",
-    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-    "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
-    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-22T13:25:32Z"
-  },
-  {
-    "id": "news-ac68aaf927c9",
-    "title": "Using decision models with A2UI",
-    "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
-    "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-22T13:25:32Z"
+    "id": "news-c0efd3bb69fc",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-22T12:00:00Z"
   },
   {
     "id": "news-2f219fe51284",
@@ -68,6 +128,16 @@
     "source": "MIT News — AI",
     "category": "AI",
     "publishedAt": "2026-12-22T10:00:00Z"
+  },
+  {
+    "id": "news-28d968d7b7b0",
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "OpenAI",
+    "category": "AI",
+    "publishedAt": "2026-12-22T00:00:00Z"
   },
   {
     "id": "news-dc43c21127a5",
@@ -408,75 +478,5 @@
     "source": "GitHub Blog",
     "category": "Programming",
     "publishedAt": "2026-12-17T23:34:10Z"
-  },
-  {
-    "id": "news-59f1bf3e6f68",
-    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-17T22:51:03Z"
-  },
-  {
-    "id": "news-4f53b7c642df",
-    "title": "To adapt an AI model to a small device, keep its training notes concise",
-    "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-17T21:00:00Z"
-  },
-  {
-    "id": "news-826ff95d406e",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-17T19:24:18Z"
-  },
-  {
-    "id": "news-f4110be563fa",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-17T17:52:43Z"
-  },
-  {
-    "id": "news-baf7193e75c1",
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "NVIDIA",
-    "category": "AI",
-    "publishedAt": "2026-12-17T17:00:35Z"
-  },
-  {
-    "id": "news-7379159793ef",
-    "title": "Global post-election report",
-    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "url": "https://openai.com/index/global-post-election-report",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-17T17:00:00Z"
-  },
-  {
-    "id": "news-68b223ca4c39",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-17T17:00:00Z"
   }
 ]
