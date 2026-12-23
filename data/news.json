@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-23T06:59:26Z"
+    "publishedAt": "2026-12-23T14:45:07Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-23T06:59:26Z"
+    "publishedAt": "2026-12-23T14:45:07Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-23T06:59:26Z"
+    "publishedAt": "2026-12-23T14:45:07Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-23T06:59:26Z"
+    "publishedAt": "2026-12-23T14:45:07Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-23T06:59:26Z"
+    "publishedAt": "2026-12-23T14:45:07Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-23T06:59:26Z"
+    "publishedAt": "2026-12-23T14:45:07Z"
+  },
+  {
+    "id": "news-db812162e119",
+    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+    "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+    "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-23T14:40:00Z"
+  },
+  {
+    "id": "news-713ddaecef5e",
+    "title": "Guarding the Planet from Solar Storms",
+    "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the…",
+    "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-23T14:00:01Z"
+  },
+  {
+    "id": "news-b98f270bbebe",
+    "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+    "summary": "This article is brought to you by The Lee Company.Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to…",
+    "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-23T12:17:45Z"
   },
   {
     "id": "news-59a41472e161",
@@ -446,36 +476,6 @@
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
     "image": "assets/images/news/cat-ai.svg",
     "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-18T00:00:00Z"
-  },
-  {
-    "id": "news-73dd2a7b8870",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T00:00:00Z"
-  },
-  {
-    "id": "news-d89c0cd582d7",
-    "title": "From better models to faster inference with Etched",
-    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T00:00:00Z"
-  },
-  {
-    "id": "news-82e2ef08ecd1",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-18T00:00:00Z"
   }
