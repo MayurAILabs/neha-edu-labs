@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-22T20:10:15Z"
+    "publishedAt": "2026-12-23T00:59:05Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-22T20:10:15Z"
+    "publishedAt": "2026-12-23T00:59:05Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,17 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-22T20:10:15Z"
-  },
-  {
-    "id": "news-9efaeac36b91",
-    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-    "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
-    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-22T20:10:15Z"
+    "publishedAt": "2026-12-23T00:59:05Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -47,13 +37,43 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-22T20:10:15Z"
+    "publishedAt": "2026-12-23T00:59:05Z"
   },
   {
     "id": "news-28f42785e9c6",
     "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
     "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
     "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-23T00:59:05Z"
+  },
+  {
+    "id": "news-52fa28a560e8",
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+    "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform…",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Google Developers",
+    "category": "Programming",
+    "publishedAt": "2026-12-23T00:59:05Z"
+  },
+  {
+    "id": "news-59a41472e161",
+    "title": "MIT community members elected to the National Academy of Inventors for 2026",
+    "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+    "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-22T20:15:00Z"
+  },
+  {
+    "id": "news-9efaeac36b91",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
@@ -458,25 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-18T00:00:00Z"
-  },
-  {
-    "id": "news-d0c14dbf5a76",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T00:00:00Z"
-  },
-  {
-    "id": "news-60eecbf2d5b0",
-    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion…",
-    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-17T23:34:10Z"
   }
 ]
