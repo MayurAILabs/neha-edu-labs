@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T08:15:01Z"
+    "publishedAt": "2026-12-24T16:06:24Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T08:15:01Z"
+    "publishedAt": "2026-12-24T16:06:24Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T08:15:01Z"
+    "publishedAt": "2026-12-24T16:06:24Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T08:15:01Z"
+    "publishedAt": "2026-12-24T16:06:24Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T08:15:01Z"
+    "publishedAt": "2026-12-24T16:06:24Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T08:15:01Z"
+    "publishedAt": "2026-12-24T16:06:24Z"
+  },
+  {
+    "id": "news-3d47c2339fb4",
+    "title": "Humanoid Robots Take a Step Back From Legs",
+    "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy,…",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-24T14:00:03Z"
   },
   {
     "id": "news-db812162e119",
@@ -464,16 +474,6 @@
     "title": "How we built Intelligent UI in ChatGPT",
     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T08:00:00Z"
-  },
-  {
-    "id": "news-3aeade938fba",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
     "image": "assets/images/news/cat-ai.svg",
     "source": "OpenAI",
     "category": "AI",
