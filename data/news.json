@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T16:06:24Z"
+    "publishedAt": "2026-12-24T21:48:34Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T16:06:24Z"
+    "publishedAt": "2026-12-24T21:48:34Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T16:06:24Z"
+    "publishedAt": "2026-12-24T21:48:34Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T16:06:24Z"
+    "publishedAt": "2026-12-24T21:48:34Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T16:06:24Z"
+    "publishedAt": "2026-12-24T21:48:34Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T16:06:24Z"
+    "publishedAt": "2026-12-24T21:48:34Z"
+  },
+  {
+    "id": "news-bb32aec20a7e",
+    "title": "MIT at COP31: Progress beyond the negotiating table",
+    "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+    "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-24T16:40:00Z"
   },
   {
     "id": "news-3d47c2339fb4",
@@ -468,15 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-18T11:30:00Z"
-  },
-  {
-    "id": "news-d7e1ba763c15",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T08:00:00Z"
   }
 ]
