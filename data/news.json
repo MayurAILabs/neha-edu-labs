@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T21:48:34Z"
+    "publishedAt": "2026-12-25T02:07:38Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T21:48:34Z"
+    "publishedAt": "2026-12-25T02:07:38Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T21:48:34Z"
+    "publishedAt": "2026-12-25T02:07:38Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T21:48:34Z"
+    "publishedAt": "2026-12-25T02:07:38Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T21:48:34Z"
+    "publishedAt": "2026-12-25T02:07:38Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-24T21:48:34Z"
+    "publishedAt": "2026-12-25T02:07:38Z"
+  },
+  {
+    "id": "news-1f76b7fe38f6",
+    "title": "IEEE Commemorates 150 Years of the Telephone",
+    "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might…",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-24T19:00:03Z"
   },
   {
     "id": "news-bb32aec20a7e",
@@ -468,15 +478,5 @@
     "source": "Google Developers",
     "category": "Programming",
     "publishedAt": "2026-12-18T13:36:17Z"
-  },
-  {
-    "id": "news-7937d54a3be5",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T11:30:00Z"
   }
 ]
