@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-27T11:34:20Z"
+    "publishedAt": "2026-12-27T17:45:13Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-27T11:34:20Z"
+    "publishedAt": "2026-12-27T17:45:13Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-27T11:34:20Z"
+    "publishedAt": "2026-12-27T17:45:13Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-27T11:34:20Z"
+    "publishedAt": "2026-12-27T17:45:13Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-27T11:34:20Z"
+    "publishedAt": "2026-12-27T17:45:13Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-27T11:34:20Z"
+    "publishedAt": "2026-12-27T17:45:13Z"
+  },
+  {
+    "id": "news-7ae5d5093d75",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "summary": "Latest update from Google DeepMind.",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google DeepMind",
+    "category": "AI",
+    "publishedAt": "2026-12-27T14:50:31Z"
+  },
+  {
+    "id": "news-5aa090991dff",
+    "title": "Modernising speed.python.org",
+    "summary": "What happened to the benchmark results on the Python Speed Center homepage?",
+    "url": "https://blog.python.org/2026/12/spe-refresh/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "Python Insider",
+    "category": "Programming",
+    "publishedAt": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "news-618dd4f1eb2f",
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t…",
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-26T15:00:02Z"
   },
   {
     "id": "news-1f76b7fe38f6",
@@ -444,36 +474,6 @@
     "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
     "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and…",
     "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-18T13:36:17Z"
-  },
-  {
-    "id": "news-17068c1039fa",
-    "title": "Google AI Studio: Publish more, see your data, track usage",
-    "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic…",
-    "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-18T13:36:17Z"
-  },
-  {
-    "id": "news-7c1570426ce8",
-    "title": "Evaluating sandbox agents with Harbor on Gemini platform",
-    "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
-    "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-18T13:36:17Z"
-  },
-  {
-    "id": "news-0f9445ae2346",
-    "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-    "summary": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and…",
-    "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
