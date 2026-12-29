@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T11:58:28Z"
+    "publishedAt": "2026-12-29T19:46:30Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T11:58:28Z"
+    "publishedAt": "2026-12-29T19:46:30Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T11:58:28Z"
+    "publishedAt": "2026-12-29T19:46:30Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T11:58:28Z"
+    "publishedAt": "2026-12-29T19:46:30Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T11:58:28Z"
+    "publishedAt": "2026-12-29T19:46:30Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,47 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T11:58:28Z"
+    "publishedAt": "2026-12-29T19:46:30Z"
+  },
+  {
+    "id": "news-a2a1b4eb5669",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt,…",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-29T16:00:00Z"
+  },
+  {
+    "id": "news-22d883547dd5",
+    "title": "Who Gets the Moon’s Radio Spectrum?",
+    "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications—on Earth, and now on the moon, too.They’ll gather at…",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-29T15:00:03Z"
+  },
+  {
+    "id": "news-17a126bdef40",
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-29T15:00:00Z"
+  },
+  {
+    "id": "news-8f5e311dbe36",
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Google AI Blog",
+    "category": "AI",
+    "publishedAt": "2026-12-29T15:00:00Z"
   },
   {
     "id": "news-4489be778a72",
@@ -438,45 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-21T00:00:00Z"
-  },
-  {
-    "id": "news-1c9692f31592",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-21T00:00:00Z"
-  },
-  {
-    "id": "news-1f38fae9d1a0",
-    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The…",
-    "url": "https://spectrum.ieee.org/california-deepfake-law",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-19T14:00:01Z"
-  },
-  {
-    "id": "news-6ce5fb37d4f4",
-    "title": "Powering Progress With Renewable Energy",
-    "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.That’s why Wei Jen Lee…",
-    "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-18T19:00:01Z"
-  },
-  {
-    "id": "news-632eb9575a93",
-    "title": "Concerto Biosciences is tapping into the power of microbial communities",
-    "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-    "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "MIT News — AI",
-    "category": "AI",
-    "publishedAt": "2026-12-18T16:00:00Z"
   }
 ]
