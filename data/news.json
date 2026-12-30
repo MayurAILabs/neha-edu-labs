@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T16:51:19Z"
+    "publishedAt": "2026-12-30T22:39:30Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T16:51:19Z"
+    "publishedAt": "2026-12-30T22:39:30Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T16:51:19Z"
+    "publishedAt": "2026-12-30T22:39:30Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T16:51:19Z"
+    "publishedAt": "2026-12-30T22:39:30Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T16:51:19Z"
+    "publishedAt": "2026-12-30T22:39:30Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T16:51:19Z"
+    "publishedAt": "2026-12-30T22:39:30Z"
   },
   {
     "id": "news-38fd1b18e825",
@@ -68,6 +68,16 @@
     "source": "GitHub Blog",
     "category": "Programming",
     "publishedAt": "2026-12-30T16:00:00Z"
+  },
+  {
+    "id": "news-1d9594aaa21e",
+    "title": "11 Engineering Milestones to Expect in 2027",
+    "summary": "Sunlike Fusion ReactorsPractical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans…",
+    "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-30T15:00:03Z"
   },
   {
     "id": "news-0b12f0f16bec",
@@ -468,15 +478,5 @@
     "source": "IEEE Spectrum",
     "category": "Engineering",
     "publishedAt": "2026-12-21T15:00:02Z"
-  },
-  {
-    "id": "news-96dc5e10ac3d",
-    "title": "Companies Race to Make Their Cochlear Implants Invisible",
-    "summary": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.”Cochlear implants…",
-    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-21T14:00:01Z"
   }
 ]
