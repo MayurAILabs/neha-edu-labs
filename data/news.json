@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T19:46:30Z"
+    "publishedAt": "2026-12-30T01:10:09Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T19:46:30Z"
+    "publishedAt": "2026-12-30T01:10:09Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T19:46:30Z"
+    "publishedAt": "2026-12-30T01:10:09Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T19:46:30Z"
+    "publishedAt": "2026-12-30T01:10:09Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T19:46:30Z"
+    "publishedAt": "2026-12-30T01:10:09Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-29T19:46:30Z"
+    "publishedAt": "2026-12-30T01:10:09Z"
+  },
+  {
+    "id": "news-713421283257",
+    "title": "Teen Mentors Open the Door to STEM Research",
+    "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology…",
+    "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-29T19:00:03Z"
   },
   {
     "id": "news-a2a1b4eb5669",
@@ -468,15 +478,5 @@
     "source": "OpenAI",
     "category": "AI",
     "publishedAt": "2026-12-21T05:44:00Z"
-  },
-  {
-    "id": "news-996a2b0ffaad",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-21T00:00:00Z"
   }
 ]
