@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T08:57:19Z"
+    "publishedAt": "2026-12-30T16:51:19Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T08:57:19Z"
+    "publishedAt": "2026-12-30T16:51:19Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T08:57:19Z"
+    "publishedAt": "2026-12-30T16:51:19Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T08:57:19Z"
+    "publishedAt": "2026-12-30T16:51:19Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T08:57:19Z"
+    "publishedAt": "2026-12-30T16:51:19Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-30T08:57:19Z"
+    "publishedAt": "2026-12-30T16:51:19Z"
+  },
+  {
+    "id": "news-38fd1b18e825",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub…",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "image": "assets/images/news/cat-programming.svg",
+    "source": "GitHub Blog",
+    "category": "Programming",
+    "publishedAt": "2026-12-30T16:00:00Z"
+  },
+  {
+    "id": "news-0b12f0f16bec",
+    "title": "Top Tech 2027",
+    "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless.Much of the activity this year will revolve around either…",
+    "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-30T13:51:35Z"
+  },
+  {
+    "id": "news-9970e3dd8422",
+    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "summary": "This article is brought to you by Spotfire.Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but…",
+    "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-29T23:09:36Z"
   },
   {
     "id": "news-713421283257",
@@ -448,35 +478,5 @@
     "source": "IEEE Spectrum",
     "category": "Engineering",
     "publishedAt": "2026-12-21T14:00:01Z"
-  },
-  {
-    "id": "news-6c6bf9729b70",
-    "title": "Introducing OpenAI Voyager",
-    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "url": "https://openai.com/index/voyager",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-21T14:00:00Z"
-  },
-  {
-    "id": "news-161319e6b534",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "url": "https://openai.com/index/gpt-ada-physics",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-21T06:00:00Z"
-  },
-  {
-    "id": "news-f63c4d8b71c5",
-    "title": "The next generation of game development",
-    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "url": "https://openai.com/index/next-generation-game-development",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "OpenAI",
-    "category": "AI",
-    "publishedAt": "2026-12-21T05:44:00Z"
   }
 ]
