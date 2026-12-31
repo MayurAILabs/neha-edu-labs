@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-31T11:54:06Z"
+    "publishedAt": "2026-12-31T19:28:07Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-31T11:54:06Z"
+    "publishedAt": "2026-12-31T19:28:07Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-31T11:54:06Z"
+    "publishedAt": "2026-12-31T19:28:07Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-31T11:54:06Z"
+    "publishedAt": "2026-12-31T19:28:07Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-31T11:54:06Z"
+    "publishedAt": "2026-12-31T19:28:07Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,37 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2026-12-31T11:54:06Z"
+    "publishedAt": "2026-12-31T19:28:07Z"
+  },
+  {
+    "id": "news-5835376434a0",
+    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+    "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared. The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish.ALLAN PINCUSEMPLOYER: Bank of…",
+    "url": "https://spectrum.ieee.org/computer-science-board-game",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-31T19:00:02Z"
+  },
+  {
+    "id": "news-906af0ccad1a",
+    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "MIT News — AI",
+    "category": "AI",
+    "publishedAt": "2026-12-31T16:00:00Z"
+  },
+  {
+    "id": "news-dbfc016a9cf5",
+    "title": "Here’s to a Year of Innovating Interestingly",
+    "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and…",
+    "url": "https://spectrum.ieee.org/weird-times-in-tech",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2026-12-31T14:00:03Z"
   },
   {
     "id": "news-38fd1b18e825",
@@ -88,6 +118,16 @@
     "source": "IEEE Spectrum",
     "category": "Engineering",
     "publishedAt": "2026-12-30T13:51:35Z"
+  },
+  {
+    "id": "news-5ad9c8e16bd3",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary": "Latest update from Hugging Face.",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "image": "assets/images/news/cat-ai.svg",
+    "source": "Hugging Face",
+    "category": "AI",
+    "publishedAt": "2026-12-30T00:00:00Z"
   },
   {
     "id": "news-9970e3dd8422",
@@ -438,45 +478,5 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-21T17:08:49Z"
-  },
-  {
-    "id": "news-eefcfcb858ef",
-    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A…",
-    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "Google Developers",
-    "category": "Programming",
-    "publishedAt": "2026-12-21T16:34:17Z"
-  },
-  {
-    "id": "news-ea65f29e8f91",
-    "title": "These are the Copilot skills GitHub employees use every day",
-    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-21T16:00:00Z"
-  },
-  {
-    "id": "news-7bf8937b38a7",
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Google AI Blog",
-    "category": "AI",
-    "publishedAt": "2026-12-21T16:00:00Z"
-  },
-  {
-    "id": "news-45510f929302",
-    "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
-    "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone, which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere…",
-    "url": "https://spectrum.ieee.org/chinese-memory-industry",
-    "image": "assets/images/news/cat-engineering.svg",
-    "source": "IEEE Spectrum",
-    "category": "Engineering",
-    "publishedAt": "2026-12-21T15:00:02Z"
   }
 ]
