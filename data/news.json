@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-02T11:56:32Z"
+    "publishedAt": "2027-01-02T17:55:06Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-02T11:56:32Z"
+    "publishedAt": "2027-01-02T17:55:06Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-02T11:56:32Z"
+    "publishedAt": "2027-01-02T17:55:06Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-02T11:56:32Z"
+    "publishedAt": "2027-01-02T17:55:06Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-02T11:56:32Z"
+    "publishedAt": "2027-01-02T17:55:06Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-02T11:56:32Z"
+    "publishedAt": "2027-01-02T17:55:06Z"
+  },
+  {
+    "id": "news-a33ab9016383",
+    "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+    "summary": "The week of his 96th birthday he fellin the unfamiliar hallway of his new wife’s home.From his sunlit bed, he told me about the Able Mousehe was developing for arthritic hands, how it could registera single pixel, how…",
+    "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2027-01-02T13:00:02Z"
   },
   {
     "id": "news-2c030d42b5d9",
@@ -468,15 +478,5 @@
     "source": "Hugging Face",
     "category": "AI",
     "publishedAt": "2026-12-21T18:12:39Z"
-  },
-  {
-    "id": "news-67bc54ac341a",
-    "title": "Highlights from Git 2.98",
-    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on…",
-    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "image": "assets/images/news/cat-programming.svg",
-    "source": "GitHub Blog",
-    "category": "Programming",
-    "publishedAt": "2026-12-21T17:30:16Z"
   }
 ]
