@@ -7,7 +7,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-01T23:13:40Z"
+    "publishedAt": "2027-01-02T04:43:23Z"
   },
   {
     "id": "news-535a1840dabf",
@@ -17,7 +17,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-01T23:13:40Z"
+    "publishedAt": "2027-01-02T04:43:23Z"
   },
   {
     "id": "news-9beb95bad27f",
@@ -27,7 +27,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-01T23:13:40Z"
+    "publishedAt": "2027-01-02T04:43:23Z"
   },
   {
     "id": "news-ac68aaf927c9",
@@ -37,7 +37,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-01T23:13:40Z"
+    "publishedAt": "2027-01-02T04:43:23Z"
   },
   {
     "id": "news-28f42785e9c6",
@@ -47,7 +47,7 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-01T23:13:40Z"
+    "publishedAt": "2027-01-02T04:43:23Z"
   },
   {
     "id": "news-52fa28a560e8",
@@ -57,7 +57,17 @@
     "image": "assets/images/news/cat-programming.svg",
     "source": "Google Developers",
     "category": "Programming",
-    "publishedAt": "2027-01-01T23:13:40Z"
+    "publishedAt": "2027-01-02T04:43:23Z"
+  },
+  {
+    "id": "news-2c030d42b5d9",
+    "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+    "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development.…",
+    "url": "https://spectrum.ieee.org/rd-spending",
+    "image": "assets/images/news/cat-engineering.svg",
+    "source": "IEEE Spectrum",
+    "category": "Engineering",
+    "publishedAt": "2027-01-01T14:00:02Z"
   },
   {
     "id": "news-5835376434a0",
@@ -468,15 +478,5 @@
     "source": "GitHub Blog",
     "category": "Programming",
     "publishedAt": "2026-12-21T17:30:16Z"
-  },
-  {
-    "id": "news-d7185ea5b9e1",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "summary": "Latest update from Hugging Face.",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "image": "assets/images/news/cat-ai.svg",
-    "source": "Hugging Face",
-    "category": "AI",
-    "publishedAt": "2026-12-21T17:08:49Z"
   }
 ]
